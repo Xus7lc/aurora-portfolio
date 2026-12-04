@@ -680,7 +680,7 @@ code {
 
 .case-badge {
   position: absolute;
-  top: 16px;
+  bottom: 14px;
   left: 16px;
   font-family: var(--font-mono);
   font-size: 0.72rem;
