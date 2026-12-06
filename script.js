@@ -222,8 +222,8 @@
       `
     },
     media: {
-      eyebrow: 'CASE 04 // SOCIAL GROWTH, LOCAL SEO & MEDIA PRODUCTION',
-      title: 'Organic Performance, Local Reviews & Editorial Credits',
+      eyebrow: 'CASE 04 // SOCIAL GROWTH, BRAND CAMPAIGNS & MEDIA PRODUCTION',
+      title: 'Organic Performance, Brand Collaborations & Editorial Credits',
       html: `
         <div class="modal-section">
           <h4>Verified Highlights</h4>
@@ -232,8 +232,8 @@
               <tr><th>Channel / Project</th><th>Measurable Result</th></tr>
             </thead>
             <tbody>
-              <tr><td>Xiaohongshu Management</td><td>200+ posts published; single post exceeded <strong>100,000+ views</strong> and 8,000+ likes; brand partnerships including Sukin</td></tr>
-              <tr><td>Melbourne Clinic Marketing</td><td>Google Business Profile and social content support maintaining <strong>200+ five-star Google reviews</strong> with zero negative feedback</td></tr>
+              <tr><td>Xiaohongshu Content &amp; Brand Promos</td><td>200+ posts published; single post exceeded <strong>100,000+ views</strong> and 8,000+ likes; campaigns with Australian brands (including Sukin) and Melbourne local clinic &amp; hospitality store-visit promotions</td></tr>
+              <tr><td>Julie Szyman (Designer Brand)</td><td>Collaborated on brand positioning, market analysis, and high-end custom wear product imagery</td></tr>
               <tr><td>Monash Open Day Exhibition</td><td>Original photography selected in top 2 of 300 participants and exhibited publicly</td></tr>
               <tr><td>C31 Melbourne Television</td><td>Selected among final collaborators for Season 14 of <em>The Struggle</em> (research, planning, camera operation)</td></tr>
               <tr><td>Web Design Projects</td><td>Led UX research and Wix builds for <em>Window to Reality Film Festival</em> and <em>TUBU</em> outdoor community</td></tr>
