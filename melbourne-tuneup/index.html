@@ -781,7 +781,7 @@
               If everything already looks solid, I will tell you honestly and save you AU$490.
             </p>
             <div class="fit-direct">
-              Direct email: xuaurora1999@gmail.com<br>
+              Direct email: digital@pixorae.com<br>
               SMS (text preferred): +61 451 099 326<br>
               Aurora Xu &middot; South Melbourne, VIC &middot; ABN 71 597 268 122
             </div>
@@ -823,7 +823,7 @@
         <a href="https://pixorae.com" target="_blank" rel="noopener noreferrer">pixorae.com</a>
         <a href="https://studio.pixorae.com" target="_blank" rel="noopener noreferrer">studio.pixorae.com</a>
         <a href="https://www.linkedin.com/in/jingchen-xu-" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="mailto:xuaurora1999@gmail.com">xuaurora1999@gmail.com</a>
+        <a href="mailto:digital@pixorae.com">digital@pixorae.com</a>
       </div>
     </div>
   </footer>
@@ -864,23 +864,23 @@
         form.addEventListener('submit', function (e) {
           e.preventDefault();
           const msg = buildMessage();
-          const mailto = 'mailto:xuaurora1999@gmail.com?subject=' +
+          const mailto = 'mailto:digital@pixorae.com?subject=' +
             encodeURIComponent(msg.subject) +
             '&body=' + encodeURIComponent(msg.body);
           window.location.href = mailto;
-          if (copyStatus) copyStatus.textContent = 'Opening email draft to xuaurora1999@gmail.com...';
+          if (copyStatus) copyStatus.textContent = 'Opening email draft to digital@pixorae.com...';
         });
       }
 
       if (copyBtn) {
         copyBtn.addEventListener('click', async function () {
           const msg = buildMessage();
-          const fullText = 'To: xuaurora1999@gmail.com\nSubject: ' + msg.subject + '\n\n' + msg.body;
+          const fullText = 'To: digital@pixorae.com\nSubject: ' + msg.subject + '\n\n' + msg.body;
           try {
             await navigator.clipboard.writeText(fullText);
-            if (copyStatus) copyStatus.textContent = 'Copied! Paste into any email app and send to xuaurora1999@gmail.com.';
+            if (copyStatus) copyStatus.textContent = 'Copied! Paste into any email app and send to digital@pixorae.com.';
           } catch (err) {
-            if (copyStatus) copyStatus.textContent = 'Email directly to xuaurora1999@gmail.com with your URL and suburb.';
+            if (copyStatus) copyStatus.textContent = 'Email directly to digital@pixorae.com with your URL and suburb.';
           }
         });
       }
